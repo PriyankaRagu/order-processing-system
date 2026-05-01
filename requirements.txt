@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic[email]
+apscheduler
+psycopg2-binary
